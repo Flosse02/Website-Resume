@@ -179,11 +179,23 @@ const projects = [
     video: repoBase + "media/videos/smartHomeV4.mp4",
     successor: "",
     location: "Home",
-    description: "A basic IOT based smarthome with google calendar integration, music playback and basic home automation. This is the second version with improved features and design. (WIP)",
+    description: "A basic IOT based smarthome with google calendar integration, music playback, jellyfin connectivity, recipe support and basic home automation. This is the fourth version with improved features and design. (WIP)",
     features: [
-      "Custom Raspberry Pi setup",
-      "Works with Google Calendar",
-      "User-friendly dashboard"
+      "Split Screen made in a 9:16 ratio",
+      "Weather",
+      "Time and date",
+      "Google Calander",
+      "Pictures Tab",
+      "Music Tab",
+      "Home Tab",
+      "Notes Tab",
+      "Camera Tab",
+      "Weather Tab",
+      "Clock Tab",
+      "Monitor Tab",
+      "Jellyfin Tab",
+      "Recipes Tab",
+      "Settings Tab",
     ],
     github: "https://github.com/Flosse02/smartHomeV4"
   },
@@ -240,33 +252,38 @@ const projects = [
     ],
     github: null
   },
-
+  
   {
     id: "smartPan",
-    title: "Smarthome Cooking App",
+    title: "Smart Pan",
     category: "UI/UX + Software Engineering",
-    image: repoBase + "media/logos/archived.png",
-    video: repoBase + "media/logos/archived.png",
+    image: repoBase + "media/images/smartPan.jpg",
+    video: repoBase + "media/videos/smartPan.mp4",
     successor: "smartHomeApp",
     location: "Home",
     description: "A cooking app that communicates with the recipe page of my Smarthome device. Has been archived and replaced with the Smarthome app",
     features: [
-      "Custom Communication Protocol",
-      "Communication with Smarthome Device",
-      "User-friendly design"
+      "Save and manage recipes",
+      "Recipe Search",
+      "Favourite recipes",
+      "Shopping list",
+      "Real-time sync",
+      "Offline caching",
+      "Custom theme support",
+      "Clean mobile-first UI (React Native)",
     ],
     github: "https://github.com/Flosse02/smartPan"
   },
 
   {
     id: "smartHomeV3",
-    title: "Smarthome Device V3",
+    title: "Smarthome Device V3 **ARCHIVED**",
     category: "UI/UX + Electrical Engineering",
     image: repoBase + "media/logos/archived.png",
     video: repoBase + "media/logos/archived.png",
     successor: "smartHomeV4",
     location: "Home",
-    description: "A basic IOT based smarthome with google calendar integration, music playback and basic home automation. This is the second version with improved features and design. (WIP)",
+    description: "A basic IOT based smarthome with google calendar integration, music playback and basic home automation. This is the third version with improved features and design. (WIP)",
     features: [
       "Custom Raspberry Pi setup",
       "Works with Google Calendar",
