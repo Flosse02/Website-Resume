@@ -154,6 +154,24 @@ const projects = [
   },
 
   {
+    id: "smartHomeApp",
+    title: "Smarthome App",
+    category: "UI/UX + Software Engineering",
+    image: repoBase + "media/images/smartHomeApp.png",
+    video: repoBase + "media/videos/smartHomeApp.mp4",
+    successor: "",
+    location: "Home",
+    description: "An app to communicate with my custom smarthome device. the app allows the user to upload pets, check status of devices, upload/use recipes and make a shopping list." +
+                 "The app is built using react native and communicates with the smarthome device via a REST API.",
+    features: [
+      "Custom Communication Protocol",
+      "Communication with Smarthome Device",
+      "User-friendly design"
+    ],
+    github: "https://github.com/Flosse02/smartHomeApp"
+  },
+
+  {
     id: "smartHomeV4",
     title: "Smarthome Device V4",
     category: "UI/UX + Electrical Engineering",
@@ -168,6 +186,76 @@ const projects = [
       "User-friendly dashboard"
     ],
     github: "https://github.com/Flosse02/smartHomeV4"
+  },
+
+  {
+    id: "petHealth",
+    title: "Pet Health App",
+    category: "UI/UX + Software Engineering",
+    image: repoBase + "media/images/petHealth.png",
+    video: repoBase + "media/videos/petHealth.mp4",
+    successor: "",
+    location: "Home",
+    description: "A pet app to track, book, monitor all your pets health needs. The app allows the user to upload pets, book appointments, upload records.",
+    features: [
+      "User-friendly design",
+      "Database integration",
+      "Pet tracking and monitoring"
+    ],
+    github: null
+  },
+
+  {
+    id: "backYardPlanner",
+    title: "Backyard Planner",
+    category: "UI/UX + Software Engineering",
+    image: repoBase + "media/images/backYardPlanner.png",
+    video: repoBase + "media/videos/backYardPlanner.mp4",
+    successor: "",
+    location: "Home",
+    description: "A backyard planning app to help you design and organize your outdoor space, including tracking plants, gardens and pipework. The app allows the user to upload a backyard layout, add plants, and visualize the design.",
+    features: [
+      "User-friendly design",
+      "Plant Database integration",
+      "Backyard design tools"
+    ],
+    github: null
+  },
+
+  {
+    id: "postMaster",
+    title: "Post Master",
+    category: "Game Design",
+    image: repoBase + "media/images/postMaster.png",
+    video: repoBase + "media/videos/postMaster.mp4",
+    successor: "",
+    location: "Home",
+    description: "A cozy, open-ended 2D sim inspired by Stardew Valley, built around life as a small-town postal worker. Players can explore the town, interact with its residents, and manage their daily postal duties. The game features a dynamic world where players can influence the town's development and build relationships with its inhabitants.",
+    features: [
+      "2D Pixel Art",
+      "Open-ended Gameplay",
+      "Dynamic World",
+      "Character Interaction",
+      "Postal Management Mechanics"
+    ],
+    github: null
+  },
+
+  {
+    id: "smartPan",
+    title: "Smarthome Cooking App",
+    category: "UI/UX + Software Engineering",
+    image: repoBase + "media/logos/archived.png",
+    video: repoBase + "media/logos/archived.png",
+    successor: "smartHomeApp",
+    location: "Home",
+    description: "A cooking app that communicates with the recipe page of my Smarthome device. Has been archived and replaced with the Smarthome app",
+    features: [
+      "Custom Communication Protocol",
+      "Communication with Smarthome Device",
+      "User-friendly design"
+    ],
+    github: "https://github.com/Flosse02/smartPan"
   },
 
   {
