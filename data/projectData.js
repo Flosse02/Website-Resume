@@ -255,10 +255,10 @@ const projects = [
   
   {
     id: "smartPan",
-    title: "Smart Pan",
+    title: "Smart Pan **ARCHIVED**",
     category: "UI/UX + Software Engineering",
-    image: repoBase + "media/images/smartPan.jpg",
-    video: repoBase + "media/videos/smartPan.mp4",
+    image: repoBase + "media/logos/archived.png",
+    video: repoBase + "media/logos/archived.png",
     successor: "smartHomeApp",
     location: "Home",
     description: "A cooking app that communicates with the recipe page of my Smarthome device. Has been archived and replaced with the Smarthome app",
