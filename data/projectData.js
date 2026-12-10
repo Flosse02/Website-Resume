@@ -168,7 +168,7 @@ const projects = [
       "Communication with Smarthome Device",
       "User-friendly design"
     ],
-    github: "https://github.com/Flosse02/smartHomeApp"
+    github: "https://github.com/Flosse02/smartHomeV4"
   },
 
   {
